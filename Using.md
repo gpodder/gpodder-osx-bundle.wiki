@@ -17,11 +17,14 @@ It has not been tested !! Well it runs on my computer, that's all I can tell.
 
 ## Instructions
 1. Download the zip from [here](https://github.com/downloads/elelay/gpoder-osx-bundle/gPodder-3.0.0_0.zip).
-2. Unzip and see the friendly violet icon
-3b. Double-click to run, and if it works, you might want to copy it to _Applications_
+1. Unzip and see the friendly violet icon
+1. Double-click to run, and if it works, you might want to copy it to _Applications_
 
 **If you had an older version of gPodder (2.xx)**, you'll have to upgrade your configuration.
+
 To do so:
+
+1. Remove the `gPodder` directory that just appeared in your home directory;
 
 1. open a Terminal (Application > Utilities > Terminal);
 

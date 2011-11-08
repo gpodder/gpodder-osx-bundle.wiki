@@ -1,1 +1,1 @@
-Welcome to the gpoder-osx-bundle wiki!
+See [Using](Using) for installation instructions.

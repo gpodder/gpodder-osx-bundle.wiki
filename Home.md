@@ -1,1 +1,1 @@
-See [Using](Using) for installation instructions.
+See [Using](https://github.com/elelay/gpoder-osx-bundle/wiki/Using) for installation instructions.

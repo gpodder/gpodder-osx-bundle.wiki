@@ -9,7 +9,7 @@ Currently there is a bundle for gPodder 2.20 (gPodder.zip) and a bundle for gPod
 Neither of them are (yet) endorsed by the gPodder team.
 
 **BE WARNED**
-It has not been tested !! Well it runs on my computer, that's all I can tell.
+It has been tested but is still experimental !!
 
 ## Requirements
 * a Mac with a 64 bits x86 hardware (eg. Intel Core 2 Duo);

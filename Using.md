@@ -5,18 +5,12 @@ This is a native (no X11) OS X 10.6 version of [gPodder](http://gpodder.org) as 
 It builds on the good work from jralls on [GTK+/OSX](http://live.gnome.org/GTK+/OSX), to build a native GTK stack on OS X and package a GTK application as an Mac OS X application.
 And of course, it wouldn't be there for the existence of gPodder itself, thanks to Thomas Perl and the other gPodder contributors.
 
-Currently there is a bundle for gPodder 2.20 (gPodder.zip) and a bundle for gPodder 3.3.0 (gPodder-3.0.0_0.zip).
-Neither of them are (yet) endorsed by the gPodder team.
-
-**BE WARNED**
-It has been tested but is still experimental !!
-
 ## Requirements
 * a Mac with a 64 bits x86 hardware (eg. Intel Core 2 Duo);
-* Snow Leopard (10.6) ; it may work with Lion, but I have not heard about any success. 
+* Snow Leopard (10.6) or later.
 
 ## Instructions
-1. Download the zip from [here](https://github.com/downloads/elelay/gpoder-osx-bundle/gPodder-3.0.0_0.zip).
+1. Download the zip from [here](https://sourceforge.net/projects/gpodder/files/macosx/).
 1. Unzip and see the friendly violet icon
 1. Double-click to run, and if it works, you might want to copy it to _Applications_
 
